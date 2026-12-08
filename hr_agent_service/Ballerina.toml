@@ -3,6 +3,7 @@ org = "studio"
 name = "hr_agent_service"
 version = "0.1.0"
 title = "HR Agent Service"
+distribution = "2201.14.2"
 
 [build-options]
 sticky = true
