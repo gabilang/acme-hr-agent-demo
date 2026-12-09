@@ -1,6 +1,6 @@
 import ballerinax/ai.wso2.integration;
 
-listener integration:CloudVoiceListener voiceListener = new (8080);
+listener integration:CloudVoiceListener voiceListener = new (9090);
 
 isolated service integration:VoiceService on voiceListener {
     isolated remote function onChatMessage(integration:ChatMessage message) returns string|error {
